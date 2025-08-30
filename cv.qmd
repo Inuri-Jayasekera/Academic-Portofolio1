@@ -1,0 +1,59 @@
+---
+title: "Curriculum Vitae"
+format: html
+---
+
+<details open>
+
+<summary><strong>Education</strong></summary>
+
+[**University of Sri Jayawardenepura**](https://www.sjp.ac.lk/) — B.Sc. (Hons) in Statistics (2022–present)\
+GPA: 3.33\
+Coursework: Data Mining, Stochastic Processes, Generalized Linear Models, Time Series, Regression, Statistical Inference, Probability Theory.
+
+[**Musaeus College**](https://www.musaeus.lk/) — GCE A/L (2007–2020), GCE O/L (2017)
+
+</details>
+
+<details>
+
+<summary><strong>Volunteering & Leadership</strong></summary>
+
+-   **President, Statistics Society (Aug 2024–present)** - Led events such as DataXplore 2025, Python Bootcamp, Estadistica 2025.\
+-   **Financial Head, Aurora 2024**- Fundraising & budgeting.
+-   **Project Head, Aura , Dubbing workshop** - Led the project committee of the Aura Online Dubbing Workshop, hosted by the dubbing division of J’pura Voice.
+-   **Assistant Event Committee head, VOCO 3.0, Dubbing workshop** - Gained valuable experience in event management, resource optimization and team coordination
+-   **Sub Editor,Statistics Society, University of Sri Jayawardenepura(June 2023- Aug 2024)**- improved skills in content writting, Post designing in Canva and team coordination
+-   **Event Committee member, Healthy A Plenty project**- Connected with international Rotaract Clubs, Contributed to a First Aid awareness program for school children and gained experiences in Sponsorship hunting.
+-   **Assistant Divisional Officer, St. John Ambulance Brigade (Jun 2024–present)**- First aider & trainer-in-training.
+
+</details>
+
+<details>
+
+<summary><strong>Projects</strong></summary>
+
+-   **COVID-19 in Ecuador (2024)** — Tools: R, R Markdown.\
+-   **Public Vehicle Analysis in Illinois (2024)** — Tools: Python; interactive dashboard.
+
+</details>
+
+<details>
+
+<summary><strong>Awards</strong></summary>
+
+-   IASSL National Poster Competition — 1st place (team), ISC 2024.\
+-   Highest performance (team), Python Bootcamp 2024.\
+-   2nd Runner-Up (team), J’pura Maths Quiz.
+
+</details>
+
+<details>
+
+<summary><strong>Skills</strong></summary>
+
+**Programming:** R, Python, Java, C\
+**Databases:** SQL\
+**Tools:** Minitab, MySQL, Google Workspace, Canva, CapCut, VS Code
+
+</details>

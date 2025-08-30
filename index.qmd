@@ -1,0 +1,39 @@
+---
+title: "Inuri Jayasekera"
+format: html
+---
+
+<div style="text-align: center;">
+  <img src="images/profile.jpg" 
+       alt="Profile picture" 
+       width="200" 
+       style="border-radius: 50%; box-shadow: 0 4px 12px rgba(0,0,0,0.1);">
+</div>
+
+[**B.Sc. (Hons) in Statistics — University of Sri Jayewardenepura**](https://science.sjp.ac.lk/sta/)
+
+I am an undergraduate pursuing a B.Sc. (Hons) in Statistics, with a strong passion for data analytics and data science. My academic journey has provided me with a solid foundation in mathematics, statistics, and computer science, which I later specialized into statistics.
+
+I am skilled in R programming and have working knowledge of Python and SQL. My strengths lie in data preprocessing, data analysis, and data visualization, where I enjoy uncovering insights and turning data into meaningful stories.
+
+Beyond academics, I am actively engaged in leadership and teamwork. I have demonstrated strong coordination, problem-solving, and leadership skills through various university activities, where I have had the opportunity to organize, collaborate, and inspire others.
+
+------------------------------------------------------------------------
+
+### Quick Links
+
+-   [View CV](cv.qmd)\
+
+-   [Projects](projects.qmd)\
+
+-   [Volunteering](volunteering.qmd)
+
+-   [Achievements](awards.qmd)
+
+### Contact
+
+-   📧 **Email:** [inurividusini\@gmail.com](mailto:inurividusini@gmail.com)\
+-   📞 **Phone:** +94 702105866\
+-   🔗 **LinkedIn:** [linkedin.com/in/inuri-jayasekera](https://linkedin.com/in/inuri-jayasekera)\
+-   **GitHub:** [github.com/Inuri-Jayasekera](https://github.com/Inuri-Jayasekera)
+-   ✍️ **Medium:** [https://medium.com/\@as2020553](https://medium.com/@as2020553){.uri}

@@ -1,0 +1,14 @@
+---
+title: "Contact"
+format: html
+---
+  
+  # Contact
+  
+  - **Email:** inurividusini@gmail.com  
+-  **Phone:** +94 702105866  
+
+Connect:  
+  -  [LinkedIn](https://linkedin.com/in/inuri-jayasekera)  
+- [GitHub](https://github.com/Inuri-Jayasekera)
+- [Medium](https://medium.com/@as2020553)

@@ -1,0 +1,10 @@
+---
+title: "Achievements"
+format: html
+---
+  
+
+  
+  - **IASSL National Poster Competition** — First place (team), ISC 2024.  
+- **Highest performance (team)** — Python Bootcamp, 2024.  
+- **2nd Runner-Up (team)** — J’pura Maths Quiz.  

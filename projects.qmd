@@ -1,0 +1,48 @@
+---
+title: "Projects"
+format: html
+---
+
+
+
+<table id="projects-table" class="display" style="width:100%">
+  <thead>
+    <tr>
+      <th>Project</th>
+      <th>Year</th>
+      <th>Tools</th>
+      <th>Summary</th>
+      <th>Link</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>COVID-19 in Ecuador — A comprehensive analysis</td>
+      <td>2024</td>
+      <td>R, R Markdown</td>
+      <td>Data-driven analysis of COVID-19 patterns and public health metrics.</td>
+      <td>—</td>
+    </tr>
+    <tr>
+      <td>Public Vehicle Analysis in Illinois</td>
+      <td>2024</td>
+      <td>Python, Dashboard</td>
+      <td>Large-scale analysis with an interactive dashboard.</td>
+      <td><a href="https://github.com/KesaraL/public-vehicle-analysis-illinois" target="_blank">GitHub</a></td>
+    </tr>
+  </tbody>
+</table>
+
+<!-- DataTables -->
+<link rel="stylesheet" href="https://cdn.datatables.net/1.13.6/css/jquery.dataTables.min.css"/>
+<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+<script src="https://cdn.datatables.net/1.13.6/js/jquery.dataTables.min.js"></script>
+
+<script>
+$(document).ready(function() {
+  $('#projects-table').DataTable({
+    pageLength: 5,
+    lengthMenu: [5, 10, 25]
+  });
+});
+</script>
